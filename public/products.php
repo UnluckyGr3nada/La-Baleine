@@ -1,3 +1,5 @@
+<!-- catalogue de cafés -->
+
 <?php
 
 require __DIR__ . '/../src/db.php';
