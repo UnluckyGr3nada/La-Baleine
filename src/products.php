@@ -6,7 +6,7 @@ function getActiveProducts(PDO $pdo): array {
     return $stmt->fetchAll();
 }
 
-function getProducts(PDO $pdo): array {
+function getProducts(PDO $pdo, int $id): ?array {
     $stmt = $pdo->query(' SELECT * FROM products WHERE id = :id AND is_active =1 ');
     $stmt->execute(['id' => $id]);
     return $stmt->fetch() ?: null;
